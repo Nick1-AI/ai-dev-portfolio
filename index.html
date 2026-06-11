@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Dev Portfolio</title>
+  <meta name="description" content="AIエンジニアのポートフォリオ — 開発成果物のショーケース" />
+  <meta property="og:title" content="AI Dev Portfolio" />
+  <meta property="og:description" content="AIエンジニアのポートフォリオ" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">AI DEV</a>
+      <ul class="nav__links">
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#works">WORKS</a></li>
+        <li><a href="#stats">STATS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO (dark) -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <p class="hero__eyebrow">AI DEVELOPER PORTFOLIO</p>
+      <h1 class="hero__title">BUILDING<br /><span class="hero__title--accent">INTELLIGENCE</span><br />FROM CODE</h1>
+      <p class="hero__sub">AIを核に据えたプロダクト開発の成果物を公開しています。<br />ゲーム・エージェント・生成AIの実験的な試みを展示中。</p>
+      <div class="hero__actions">
+        <a href="#works" class="btn btn--primary">WORKS を見る</a>
+        <a href="#contact" class="btn btn--ghost">CONTACT</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ABOUT (light) -->
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <p class="section-label">ABOUT</p>
+        <h2 class="section-title">AI 開発者として<br />実験と実装を繰り返す</h2>
+        <p class="about__body">
+          Claude などの大規模言語モデルを活用したプロダクト開発に取り組んでいます。
+          ゲームエンジン・エージェントシステム・インタラクティブUIなど、
+          幅広い領域でAIの可能性を探求しています。
+        </p>
+        <div class="about__skills">
+          <span class="tag">Claude API</span>
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">Game Dev</span>
+          <span class="tag">Generative AI</span>
+          <span class="tag">Prompt Engineering</span>
+        </div>
+      </div>
+      <div class="about__image-wrap">
+        <img src="images/cyber_tetris_screenshot.png" alt="Cyber Tetris — AI開発成果物" class="about__image" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS (dark) -->
+  <section class="works section section--dark" id="works">
+    <div class="container">
+      <p class="section-label section-label--light">WORKS</p>
+      <h2 class="section-title section-title--light">開発成果物</h2>
+
+      <div class="works__filters">
+        <button class="filter-btn filter-btn--active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="game">GAME</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+        <button class="filter-btn" data-filter="web">WEB</button>
+      </div>
+
+      <div class="works__grid" id="worksGrid">
+
+        <article class="work-card" data-category="game ai">
+          <div class="work-card__img-wrap">
+            <img src="images/cyber_tetris.png" alt="Cyber Tetris" loading="lazy" />
+            <div class="work-card__overlay">
+              <span class="work-card__view">VIEW PROJECT</span>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag tag--dark">GAME</span>
+              <span class="tag tag--dark">AI</span>
+              <span class="tag tag--dark">JavaScript</span>
+            </div>
+            <h3 class="work-card__title">CYBER TETRIS</h3>
+            <p class="work-card__desc">ネオン都市を舞台にしたサイバーパンク風テトリス。AI支援でゲームロジックとビジュアルを実装。</p>
+          </div>
+        </article>
+
+        <!-- placeholder cards -->
+        <article class="work-card work-card--placeholder" data-category="ai">
+          <div class="work-card__img-wrap work-card__img-wrap--empty">
+            <span class="work-card__coming">COMING SOON</span>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag tag--dark">AI</span>
+              <span class="tag tag--dark">Agent</span>
+            </div>
+            <h3 class="work-card__title">AI AGENT PROJECT</h3>
+            <p class="work-card__desc">Claude を用いた自律エージェントシステム。開発中。</p>
+          </div>
+        </article>
+
+        <article class="work-card work-card--placeholder" data-category="web">
+          <div class="work-card__img-wrap work-card__img-wrap--empty">
+            <span class="work-card__coming">COMING SOON</span>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag tag--dark">WEB</span>
+              <span class="tag tag--dark">UI/UX</span>
+            </div>
+            <h3 class="work-card__title">GENERATIVE UI</h3>
+            <p class="work-card__desc">生成AIを活用したダイナミックUIの実験的プロジェクト。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS (light) -->
+  <section class="stats section" id="stats">
+    <div class="container stats__inner">
+      <div class="stat">
+        <span class="stat__num">01</span>
+        <span class="stat__label">PUBLISHED PROJECTS</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">07+</span>
+        <span class="stat__label">TECHNOLOGIES USED</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">∞</span>
+        <span class="stat__label">EXPERIMENTS IN PROGRESS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (dark) -->
+  <section class="contact section section--dark" id="contact">
+    <div class="container contact__inner">
+      <p class="section-label section-label--light">CONTACT</p>
+      <h2 class="section-title section-title--light">一緒に何か作りましょう</h2>
+      <p class="contact__sub">プロジェクトのご相談・コラボレーション・フィードバックはこちらから。</p>
+      <a href="mailto:example@example.com" class="btn btn--primary btn--lg">SEND MESSAGE</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__logo">AI DEV</span>
+      <span class="footer__copy">© 2026 AI Dev Portfolio. Built with Claude.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
